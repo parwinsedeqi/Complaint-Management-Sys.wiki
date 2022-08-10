@@ -1,2 +1,4 @@
-https://github.com/parwinsedeqi/Complaint-Management-Sys/wiki/Class-Diagram
+## Class Diagram
 
+
+![](https://github.com/parwinsedeqi/Complaint-Management-Sys/blob/main/Class%20Diagram.png)
