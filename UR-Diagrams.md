@@ -2,12 +2,16 @@
 We use in many various Diagrams in our Model to represent a good view of our system .
 ## indispensable Diagrams  are:
 1- Class Diagram
+
 2- Use case Diagram
+
 3- Sequence Diagram
+
 4- Activity Diagram
 
 
-##Class Diagram
+
+## Class Diagram
 it Represents The structure of our System .
 A class diagram is an illustration of the relationships and source code dependencies among classes in the Unified Modeling Language (UML). In this context, a class defines the methods and variables in an object, which is a specific entity in a program or the unit of code representing that entity
 ## Use case Diagram
@@ -15,7 +19,7 @@ It represents the interaction between user and System.
 Image result for what is Use Case
 Use cases are another tool for capturing functional requirements of the system. They define a goal-oriented set of interactions between external actors (parties outside of the system that interact with the system) and the system.
 
-##Sequence Diagram
+## Sequence Diagram
 it represents the every step of interaction between user and system and the response.
 A sequence diagram is a Unified Modeling Language (UML) diagram that illustrates the sequence of messages between objects in an interaction. A sequence diagram consists of a group of objects that are represented by lifelines, and the messages that they exchange over time during the interaction.
 
